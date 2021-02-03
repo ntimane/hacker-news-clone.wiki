@@ -15,3 +15,10 @@ Technologies Used
 -	REST
 -	JMeter
 
+Overview
+This application is a working clone of hacker news.
+CURL was used to fetch the data, and display in real time as the call backs are being done. 
+
+Classes
+1. Main class: **hackerNewsClone**
+
