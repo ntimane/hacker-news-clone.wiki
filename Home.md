@@ -1,3 +1,5 @@
+[https://github.com/ntimane/hacker-news-clone/blob/main/images/Screenshot%20(121).png](https://github.com/ntimane/hacker-news-clone/blob/main/images/Screenshot%20(121).png)
+
 Documentation for Hacker News Clone 
 Author: Katlego Ntimane
 Developer: Katlego Ntimane
