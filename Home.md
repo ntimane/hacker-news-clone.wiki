@@ -1,0 +1,15 @@
+Documentation for Hacker News Clone 
+Author: Katlego Ntimane
+Developer: Katlego Ntimane
+
+Introduction
+- This application was developed with native PHP, no frameworks. The framework version was created in Codeigniter and can be made available upon request.
+
+- This application is a clone of the Hacker News Website (https://news.ycombinator.com), documentation can be found here - https://github.com/HackerNews/API
+
+Technologies Used
+-	PHP
+-	MySQL
+-	REST
+-	JMeter
+
